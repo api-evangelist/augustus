@@ -72,7 +72,7 @@ Augustus (formerly Ivy, getivy.io) is a global payments and banking platform tha
 
 Everything profiled for Augustus is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/augustus/](https://apis.io/providers/augustus/)** — or go straight to one of the APIs or properties below.
 
-### APIs (15)
+### APIs (20)
 
 - [Ivy API (Open Banking)](https://apis.io/apis/augustus/ivy-api/) — The 2023-01-01 Ivy API for Open Banking pay-ins and Manual Bank Transfer. Checkout sessions, orders, customers, refunds, banks, capabilities, and…
 - [Augustus Account Programs API](https://apis.io/apis/augustus/augustus-account-programs-api/) — The Account Programs API from Augustus — 3 operation(s) for account programs.
@@ -89,6 +89,11 @@ Everything profiled for Augustus is published on APIs.io rather than in this rep
 - [Augustus Webhook Deliveries API](https://apis.io/apis/augustus/augustus-webhook-deliveries-api/) — The Webhook Deliveries API from Augustus — 3 operation(s) for webhook deliveries.
 - [Augustus Webhook Subscriptions API](https://apis.io/apis/augustus/augustus-webhook-subscriptions-api/) — The Webhook Subscriptions API from Augustus — 3 operation(s) for webhook subscriptions.
 - [Augustus Webhook Events API](https://apis.io/apis/augustus/augustus-webhook-events-api/) — The Webhook Events API from Augustus — 0 operation(s) for webhook events.
+- [Augustus Account Holders API](https://apis.io/apis/augustus/augustus-account-holders-api/) — The Account Holders API from Augustus — 2 operation(s) for account holders.
+- [Augustus Counterparties API](https://apis.io/apis/augustus/augustus-counterparties-api/) — The Counterparties API from Augustus — 2 operation(s) for counterparties.
+- [Augustus Payout Tracking Events API](https://apis.io/apis/augustus/augustus-payout-tracking-events-api/) — The Payout Tracking Events API from Augustus — 2 operation(s) for payout tracking events.
+- [Augustus Simulations API](https://apis.io/apis/augustus/augustus-simulations-api/) — The Simulations API from Augustus — 20 operation(s) for simulations.
+- [Augustus Transactions API](https://apis.io/apis/augustus/augustus-transactions-api/) — The Transactions API from Augustus — 2 operation(s) for transactions.
 
 ### Published properties
 
@@ -112,6 +117,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Augustus Agentic Access](https://apis.io/agentic-access/augustus/augustus-agentic-access/)
 
+#### JSON Schema (49)
+
+The data models the API reads and writes.
+
+- [AccountBalanceResourceDto](https://apis.io/schemas/augustus/augustus-account-balance-resource-dto/)
+- [AccountDrainSimulationResourceDto](https://apis.io/schemas/augustus/augustus-account-drain-simulation-resource-dto/)
+- [AccountHolderResourceDto](https://apis.io/schemas/augustus/augustus-account-holder-resource-dto/)
+- [AccountProgramBalanceResourceDto](https://apis.io/schemas/augustus/augustus-account-program-balance-resource-dto/)
+- [AccountProgramDrainSimulationResourceDto](https://apis.io/schemas/augustus/augustus-account-program-drain-simulation-resource-dto/)
+- [AccountProgramResourceDto](https://apis.io/schemas/augustus/augustus-account-program-resource-dto/)
+- [AccountResourceDto](https://apis.io/schemas/augustus/augustus-account-resource-dto/)
+- [ApiKeyResourceDto](https://apis.io/schemas/augustus/augustus-api-key-resource-dto/)
+- [CloseAccountBodyDto](https://apis.io/schemas/augustus/augustus-close-account-body-dto/)
+- [ConversionResourceDto](https://apis.io/schemas/augustus/augustus-conversion-resource-dto/)
+- [CounterpartyResourceDto](https://apis.io/schemas/augustus/augustus-counterparty-resource-dto/)
+- [CreateAccountBodyDto](https://apis.io/schemas/augustus/augustus-create-account-body-dto/)
+- [CreateAccountHolderBodyDto](https://apis.io/schemas/augustus/augustus-create-account-holder-body-dto/)
+- [CreateAccountProgramSimulationBodyDto](https://apis.io/schemas/augustus/augustus-create-account-program-simulation-body-dto/)
+- [CreateConversionBodyDto](https://apis.io/schemas/augustus/augustus-create-conversion-body-dto/)
+- [CreateCounterpartyBodyDto](https://apis.io/schemas/augustus/augustus-create-counterparty-body-dto/)
+- [CreateDepositSimulationBodyDto](https://apis.io/schemas/augustus/augustus-create-deposit-simulation-body-dto/)
+- [CreatePayoutBodyDto](https://apis.io/schemas/augustus/augustus-create-payout-body-dto/)
+- [CreateReturnBodyDto](https://apis.io/schemas/augustus/augustus-create-return-body-dto/)
+- [CreateWebhookSubscriptionBodyDto](https://apis.io/schemas/augustus/augustus-create-webhook-subscription-body-dto/)
+- [DepositResourceDto](https://apis.io/schemas/augustus/augustus-deposit-resource-dto/)
+- [DrainAccountProgramSimulationBodyDto](https://apis.io/schemas/augustus/augustus-drain-account-program-simulation-body-dto/)
+- [DrainAccountSimulationBodyDto](https://apis.io/schemas/augustus/augustus-drain-account-simulation-body-dto/)
+- [EventResourceDto](https://apis.io/schemas/augustus/augustus-event-resource-dto/)
+- [GetIndicativeQuoteResponseDto](https://apis.io/schemas/augustus/augustus-get-indicative-quote-response-dto/)
+- …and 24 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Augustus Context](https://apis.io/jsonld/augustus/augustus-context/)
+
 #### Collections (13)
 
 Postman and Open Collection request collections.
@@ -130,11 +172,19 @@ Postman and Open Collection request collections.
 - [Augustus Banking Account Programs Webhook Deliveries API](https://apis.io/collections/augustus/open-augustus-webhook-deliveries-api/)
 - [Augustus Banking Account Programs Webhook Subscriptions API](https://apis.io/collections/augustus/open-augustus-webhook-subscriptions-api/)
 
-#### Overlays (1)
+#### Overlays (3)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [Augustus Api Versions Api Certification Overlay](https://apis.io/overlays/augustus/augustus-api-versions-api-certification-overlay/)
 - [Augustus Banking Overlay](https://apis.io/overlays/augustus/augustus-banking-overlay/)
+- [Augustus Scopes Api Certification Overlay](https://apis.io/overlays/augustus/augustus-scopes-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Augustus API Rules](https://apis.io/rules/augustus/augustus-rules/)
 
 #### Security (2)
 
@@ -159,8 +209,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://docs.augustus.com/v1/introduction)
 - [Sign up](https://dashboard.augustus.com/sign-up)
 - [Support](https://augustus.com/company/contact)
+- [Blog](https://augustus.com/blog/how-stablecoins-are-revolutionizing-cross-border-payments)
 - [Terms of service](https://augustus.com/legal/terms)
 - [Privacy policy](https://augustus.com/legal/privacy)
+- [GitHub](https://github.com/augustus)
 - [Status](https://status.getivy.io)
 
 ## API Evangelist rating
