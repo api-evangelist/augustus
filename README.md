@@ -172,12 +172,13 @@ Postman and Open Collection request collections.
 - [Augustus Banking Account Programs Webhook Deliveries API](https://apis.io/collections/augustus/open-augustus-webhook-deliveries-api/)
 - [Augustus Banking Account Programs Webhook Subscriptions API](https://apis.io/collections/augustus/open-augustus-webhook-subscriptions-api/)
 
-#### Overlays (3)
+#### Overlays (4)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
 - [Augustus Api Versions Api Certification Overlay](https://apis.io/overlays/augustus/augustus-api-versions-api-certification-overlay/)
 - [Augustus Banking Overlay](https://apis.io/overlays/augustus/augustus-banking-overlay/)
+- [Augustus Openapi Overlay](https://apis.io/overlays/augustus/augustus-openapi-overlay/)
 - [Augustus Scopes Api Certification Overlay](https://apis.io/overlays/augustus/augustus-scopes-api-certification-overlay/)
 
 #### Governance rules (1)
@@ -209,6 +210,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [API reference](https://docs.augustus.com/v1/introduction)
 - [Sign up](https://dashboard.augustus.com/sign-up)
 - [Support](https://augustus.com/company/contact)
+- [Changelog](https://docs.augustus.com/changelog)
 - [Blog](https://augustus.com/blog/how-stablecoins-are-revolutionizing-cross-border-payments)
 - [Terms of service](https://augustus.com/legal/terms)
 - [Privacy policy](https://augustus.com/legal/privacy)
@@ -217,18 +219,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 46.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.3** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 56.9 |
-| Contract governance | 4.5 |
-| Operational transparency | 23.7 |
+| Contract quality | 62.9 |
+| Contract governance | 18.2 |
+| Operational transparency | 31.0 |
 | Developer ergonomics | 70.8 |
-| Access clarity | 27.6 |
+| Access clarity | 17.0 |
 
-**Agent readiness 35.5** — agent-ready
+**Agent readiness 39.9** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -239,9 +241,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | verified |
 | Error Semantics | documented (partial credit) |
-| OpenAPI Examples | — |
+| OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -253,8 +255,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 33.1** — Banking & Open Finance
+**Regulatory alignment 28.3** — Banking & Open Finance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/augustus/](https://apis.io/providers/augustus/).
 
